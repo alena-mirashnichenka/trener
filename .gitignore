@@ -1,0 +1,4 @@
+.claude/
+node_modules/
+.seed.json
+.figs.html
